@@ -1,6 +1,8 @@
 # Hora Extra HTML - The Hunger Games
 Exercício prático de preparação para o teste de HTML. Duração: Feito para 120 minutos
 
+<img width="800" height="305" alt="image" src="https://github.com/user-attachments/assets/8c0b4cd1-1717-4863-8ee6-14c08fb32b85" />
+
 ## Preparação
 1. No desktop da sua máquina de trabalho, crie uma pasta com o seu nº
 mecanográfico;
